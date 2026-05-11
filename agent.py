@@ -41,8 +41,7 @@ def get_stock_price(ticker: str) -> str:
     except Exception as e:
         return f"Error fetching stock price for {ticker}: {str(e)}"
     
-@tool
-#create 
+
 
 # 2. Setup the Brain (Gemini 2.5 Flash)
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
@@ -61,7 +60,7 @@ agent = create_agent( # method from langchain
 
 
 if __name__ == "__main__":
-    print("--- 🤖 Chat Agent Online ---")
+    print("--- 🤖 Modern Agent Online ---")
     userprompt = st.chat_input("Let's ask the questions here")
     #Display User Message
     if userprompt:
